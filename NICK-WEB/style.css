@@ -1,0 +1,11 @@
+/* author: Jorge Cheevers
+https://codepen.io/jorgecheevers/pen/QWBPzmJ*/
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
